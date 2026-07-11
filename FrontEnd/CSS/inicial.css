@@ -1,0 +1,478 @@
+
+/*========================== 
+    VARIAVEIS DE CORES
+========================== */
+
+:root {
+
+    --roxo--:   #8e6db5;
+    --azul--:   #91a4ce;
+    --roxo2--:  #5b289e;
+    --roxo3--:  #8f73b2;
+    --roxo4--:  #9c7bc2;
+    --roxo5--:  rgb(72, 26, 110);
+    --roxo6--:  rgba(68, 34, 124, 0.911);
+    --roxo7--:  #a66cff;
+    --roxo8--:  #390266;
+    --roxo9--:  #5e3a8c;
+    --roxo10--: #604c72e1;
+    --roxo11--: #512d80;
+    --roxo12--: #3e04506c;
+    --roxo13--: #6413c0;
+
+    --fundo--:  #dedae0;
+
+    --verdeF--:  #91ff00;
+    --verdeT--:  #408811;
+    --verdeHA--: rgb(58, 255, 68);
+    --verde2--:  #2e8b57;
+    --verde3--:  #256d46;
+    --verde4--:  #08af10;
+
+    --brancoA--: aliceblue;
+    --paragrafoE--: white;
+    --paragrafoE1--: #333;
+    --tituloAF1--: #792cff9f;
+    --tituloAF2--: #3f7cff9a;
+    --tituloAF3--: #15a715a6;
+
+    --cor1--:#ccc;
+    --cor2--:#555;
+    --cor3--:#e9e9e9;
+    --cor4--: #fff;
+    --cor5--:#d9534f;
+    --cor6--: #00ff00;
+
+
+
+
+    --preto--: black;
+    --branco--: white;
+
+    --oTitulo--: #1b4d5c;
+    --subtitulo--: #0f3d3e;
+    --lateral--: #2a9d8f;
+
+}
+
+
+/*========================== 
+          RESET/BODY 
+========================== */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background: var(--fundo--);
+    justify-content: space-between;
+
+}
+
+/*========================== 
+            MAIN 
+========================== */
+
+.conteiner{
+
+    display: flex;
+    align-items: flex-start; 
+    gap: 20px; 
+
+}
+
+.conteiner1{
+
+    background-color: #f5e9ff44;
+    padding: 20px;
+    margin: 60px 150px;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 2px 3px 9px rgb(14, 0, 32);
+    width: min(890px, 100%);
+    min-height: 630px;
+    height: auto;
+    
+
+}
+
+/* TITULO */
+
+.tituloI{
+
+    font-size:38px;
+    text-align: center;  
+    font-weight: 700;
+    color: var(--verdeT--);
+    letter-spacing: 1px;
+    text-shadow:
+    0 1px 2px rgba(0,0,0,0.12);
+
+}
+
+.tituloI::after{
+
+    content: "";
+    display: block;
+    width: 360px;
+    height: 4px;
+    margin: 10px  auto 15px auto;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #792cff9f,
+        #3f7cff9a,
+        #15a715a6
+        
+    );
+
+}
+
+/* LINK E TEXTO*/
+
+.pI{
+
+    padding: 10px;
+    font-size: 19.25px;
+    color:#1c3803;
+
+}
+
+
+.linkP{
+    
+    text-decoration:underline;
+    color: #028508;
+
+}
+
+.linkP:hover{
+
+    color: var(--roxo2--);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+}
+
+/*MEDIDAS DOI VIDEO DA PÁGINA*/
+
+.vI{
+   
+    margin: 60px 90px 60px 50px;
+    border: none;
+    border-radius: 25px;
+    
+}
+
+/*FRASE EXCLUSIVA DO SITE*/
+
+.conteiner3{
+
+    background-color: #f5e9ff44;
+    width: 475px;
+    height: 215px;
+    padding: 20px;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 2px 3px 9px rgb(30, 100, 2);
+    text-align: center;
+    
+}
+
+.frase{
+
+    color:#1c3803;
+    font-size: 23px;
+    line-height: 1.5;
+    
+}
+
+.destaque1{
+
+    color:#5819a0;
+    font-size: 22px;
+
+}
+
+
+/* =========================================
+   TABLETS (768px até 1024px)
+========================================= */
+
+@media (min-width:768px) and (max-width:1024px){
+
+ 
+
+    .conteiner{
+
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        padding: 30px;
+    
+    }
+
+    .conteiner1{
+
+        width: 95%;
+        height: auto;
+        margin: 20px 0;
+
+    }
+
+    .conteiner2{
+
+        width: 95%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .vI{
+
+        width: 100%;
+        max-width: 700px;
+        height: 400px;
+        margin: 0 0 30px 0;
+
+    }
+
+    .conteiner3{
+
+        width: 100%;
+        max-width: 700px;
+        height: auto;
+        padding: 25px;
+
+    }
+
+    .tituloI{
+
+        font-size: 32px;
+
+    }
+
+    .tituloI::after{
+
+        width: 300px;
+
+    }
+
+    .pI{
+
+        font-size: 18px;
+        line-height: 1.7;
+
+    }
+
+    .acessibilidade-container {
+
+        position: fixed;
+        top: 25%;
+        right: 20px;
+        z-index: 9999;
+
+    }
+
+    .rodape{
+
+        margin-bottom: 2%;
+
+    }
+
+}
+
+/* =========================================
+   CELULARES NOVOS (376px até 767px)
+========================================= */
+
+@media (min-width:376px) and (max-width:767px){
+
+    
+    
+    .conteiner{
+
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 30px;
+    
+    }
+
+    .conteiner1{
+
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 20px;
+
+    }
+
+    .conteiner2{
+
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .tituloI{
+
+        font-size: 28px;
+
+    }
+
+    .tituloI::after{
+
+        width: 220px;
+
+    }
+
+    .pI{
+
+        font-size: 16px;
+        line-height: 1.6;
+        padding: 8px 0;
+
+    }
+
+    .vI{
+
+        width: 100%;
+        height: 240px;
+        margin: 0 0 25px 0;
+
+    }
+
+    .conteiner3{
+
+        width: 100%;
+        height: auto;
+        padding: 18px;
+
+    }
+
+    .frase{
+
+        font-size: 18px;
+
+    }
+
+    .destaque1{
+
+        font-size: 19px;
+
+    }
+    
+}
+
+/* =========================================
+   CELULARES ANTIGOS (até 375px)
+========================================= */
+
+@media (max-width:375px){
+
+    .conteiner{
+
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 25px;
+
+    }
+
+    .conteiner1{ 
+
+        width: 100%;
+        margin: 0;
+        padding: 15px;
+        height: auto;
+        border-radius: 18px;
+
+    }
+
+    .conteiner2{
+
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .tituloI{
+
+        font-size: 24px;
+        line-height: 1.3;
+
+    }
+
+    .tituloI::after{
+
+        width: 180px;
+        margin: 8px auto 15px;
+
+    }
+
+    .pI{ 
+
+        font-size: 15px;
+        line-height: 1.6;
+        padding: 6px 0;
+
+    }
+
+    .vI{
+
+        width: 100%;
+        height: 200px;
+        margin: 0 0 20px 0;
+        border-radius: 15px;
+
+    }
+
+    .conteiner3{
+
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        border-radius: 18px;
+
+    }
+
+    .frase{
+
+        font-size: 16px;
+        line-height: 1.5;
+
+    }
+
+    .destaque1{
+
+        font-size: 17px;
+
+    }
+
+    #btn-acessibilidade {
+
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: none;
+        background: #023b8500;
+        font-size: 28px;
+        cursor: pointer;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+
+    }
+
+
+}

@@ -1,0 +1,452 @@
+/*========================== 
+    VARIAVEIS DE CORES
+========================== */
+
+:root {
+
+    --roxo--:   #8e6db5;
+    --azul--:   #91a4ce;
+    --roxo2--:  #5b289e;
+    --roxo3--:  #8f73b2;
+    --roxo4--:  #9c7bc2;
+    --roxo5--:  rgb(72, 26, 110);
+    --roxo6--:  rgba(68, 34, 124, 0.911);
+    --roxo7--:  #a66cff;
+    --roxo8--:  #390266;
+    --roxo9--:  #5e3a8c;
+    --roxo10--: #604c72e1;
+    --roxo11--: #512d80;
+    --roxo12--: #3e04506c;
+    --roxo13--: #6413c0;
+
+    --sombra--:0 10px 25px rgba(0,0,0,0.08);
+
+    --fundo--:  #dedae0;
+
+    --verdeF--:  #91ff00;
+    --verdeT--:  #408811;
+    --verdeHA--: rgb(58, 255, 68);
+    --verde2--:  #2e8b57;
+    --verde3--:  #256d46;
+    --verde4--:  #08af10;
+
+    --inicio-2025--: #c48cfc;
+    --atual-2025--: #9b4dff;   
+    --inicio-2026--: #5e17c9;
+
+    --hover-suave--: #c84dff;
+    --hover-alerta--: #a000f5;
+    --hover-sirene--: #ff00d4;
+
+    --brancoA--: aliceblue;
+    --paragrafoE--: white;
+    --paragrafoE1--: #333;
+    --tituloAF1--: #792cff9f;
+    --tituloAF2--: #3f7cff9a;
+    --tituloAF3--: #15a715a6;
+
+    --cor1--:#ccc;
+    --cor2--:#555;
+    --cor3--:#e9e9e9;
+    --cor4--: #fff;
+    --cor5--:#d9534f;
+    --cor6--: #00ff00;
+
+    --preto--: black;
+    --branco--: white;
+
+    --oTitulo--: #1b4d5c;
+    --subtitulo--: #0f3d3e;
+    --lateral--: #2a9d8f;
+
+}
+
+/*========================== 
+          RESET/BODY 
+========================== */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:
+    linear-gradient(
+        180deg,
+        #ece4f5,
+        #f7f3fb
+    );
+
+    color:var(--texto);
+
+}
+
+/*=========================================
+                    MAIN
+=========================================*/
+
+
+main{
+
+    width:100%;
+    padding:50px 25px;
+
+}
+
+.banner-denuncia{
+
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+    margin-bottom:50px;
+    background:
+    linear-gradient(
+        135deg,
+        rgba(91,40,158,0.95),
+        rgba(123,73,189,0.92)
+    );
+
+    border-radius:30px;
+    padding:60px 50px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(91,40,158,0.18);
+    text-align: center;
+
+}
+
+.bP{
+
+    color:#f4f4f4;
+    line-height:1.8;
+    font-size:22px;
+    position:relative;
+    z-index:2;
+    text-align: center;
+
+}
+
+.hero-contato{
+
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:35px;
+    max-width:1400px;
+    margin:auto;
+
+}
+
+.titulo, .titulo1{
+
+    font-size:38px;
+    text-align: center;  
+    font-weight: 700;
+    color: var(--verdeT--);
+    letter-spacing: 1px;
+    text-shadow:
+    0 1px 2px rgba(0,0,0,0.12);
+
+}
+
+.titulo::after, .titulo1::after{
+
+    content: "";
+    display: block;
+    width: 320px;
+    height: 4px;
+    margin: 10px  auto 15px auto;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #792cff9f,
+        #3f7cff9a,
+        #15a715a6
+        
+    );
+
+}
+
+.titulo1{
+
+    color: var(--branco--);
+}
+
+.titulo1::after{
+
+    width: 560px;
+    background: linear-gradient(
+        90deg,
+        #792cffde,
+        #3f7cffe1,
+        #15a715ce
+        
+    );
+
+}
+
+
+.coluna_flex{
+
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+
+}
+
+.contato-denuncia{
+
+    background:var(--branco--);
+    border-radius:22px;
+    padding:20px;
+    display:flex;
+    gap:20px;
+    align-items:center;
+    box-shadow:var(--sombra--);
+    border-left:8px solid var(--roxo2--);
+
+}
+
+.texto_denuncia{
+
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin: auto;
+
+}
+
+.texto_denuncia h3{
+
+    color:var(--roxo1);
+    font-size:20px;
+
+}
+
+.texto_denuncia p{
+
+    color:var(--texto2);
+    line-height:1.6;
+    font-size:18px;
+
+}
+
+.coluna2_flex{
+
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+
+}
+
+.texto{
+
+    background:var(--branco--);
+    border-radius:24px;
+    padding:28px;
+    box-shadow:var(--sombra--);
+    position:relative;
+    overflow:hidden;
+
+}
+
+.texto::before{
+
+    content:"";
+    position:absolute;
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:rgb(167, 108, 255);
+    top:-30px;
+    right:-30px;
+
+}
+
+.texto h3{
+
+    color:var(--roxo1);
+    margin-bottom:15px;
+    font-size:22px;
+    position:relative;
+    z-index:2;
+
+}
+
+.texto p{
+
+    color:var(--texto2);
+    line-height:1.8;
+    font-size:16px;
+    position:relative;
+    z-index:2;
+
+}
+
+.alerta-final{
+
+    max-width:1400px;
+    margin:50px auto 0 auto;
+
+    background: 
+     linear-gradient(
+        135deg,
+        rgba(91,40,158,0.95),
+        rgba(123,73,189,0.92)
+    );
+    padding:35px;
+    border-radius:25px;
+    color:var(--branco--);
+    text-align:center;
+    box-shadow:0 15px 35px rgba(91,40,158,0.2);
+
+}
+
+.alerta-final h2{
+
+    margin-bottom:15px;
+    font-size:32px;
+
+}
+
+.alerta-final p{
+
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    font-size: 22px;
+
+}
+/*=========================================
+            RESPONSIVIDADE (MEDIA QUERIES)
+=========================================*/
+
+/* Dispositivos de tela média / Tablets (até 1024px) */
+
+@media (max-width: 1024px) {
+
+    .hero-contato {
+
+        grid-template-columns: 1fr; 
+        gap: 40px;
+
+    }
+
+    .banner-denuncia {
+
+        padding: 50px 40px; 
+
+    }
+}
+
+/* Tablets em modo retrato e celulares grandes (até 768px) */
+
+@media (max-width: 768px) {
+
+    main {
+
+        padding: 30px 15px; 
+
+    }
+
+    .titulo::after {
+
+        width: 80%;
+        max-width: 320px;
+
+    }
+
+    .titulo1::after {
+
+        width: 90%;
+        max-width: 560px;
+
+    }
+
+    .titulo, .titulo1 {
+
+        font-size: 30px;
+
+    }
+
+    .bP, .alerta-final p {
+
+        font-size: 18px;
+
+    }
+
+    .alerta-final h2 {
+
+        font-size: 26px;
+
+    }
+
+    .contato-denuncia {
+
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+
+    }
+
+    .texto_denuncia {
+
+        align-items: center;
+
+    }
+
+}
+
+/* Celulares pequenos (até 480px) */
+
+@media (max-width: 480px) {
+
+    .banner-denuncia {
+
+        padding: 30px 20px;
+        border-radius: 20px;
+
+    }
+
+    .titulo, .titulo1 {
+
+        font-size: 26px;
+
+    }
+
+    .bP {
+
+        font-size: 16px;
+
+    }
+
+    .texto {
+
+        padding: 20px;
+
+    }
+
+
+    .texto::before {
+
+        width: 60px;
+        height: 60px;
+        top: -20px;
+        right: -20px;
+
+    }
+
+    .alerta-final {
+
+        padding: 25px 15px;
+        border-radius: 15px;
+
+    }
+    
+}
+

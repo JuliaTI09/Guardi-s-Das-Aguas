@@ -1,0 +1,90 @@
+/* Estilos específicos para a tela de recuperação */
+
+*{
+    font-family: 'Inter', sans-serif;
+}
+
+.ocultar-form form, 
+.ocultar-form .titulo, 
+.ocultar-form .subtitulo {
+
+    display: none;
+
+}
+
+#mensagem-sucesso {
+
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f8fafc;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    animation: fadeIn 0.5s ease;
+
+}
+
+.icone-check {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: #10b981; 
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+
+}
+
+#mensagem-sucesso h3 {
+
+    color: var(--texto-principal);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+
+}
+
+#mensagem-sucesso p {
+
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+}
+
+#btn-enviar-link{
+
+    background-color: rgb(192, 255, 194);
+    border: none;
+    width: 100%;
+    height: 40px;
+    padding: 3px;
+    cursor: pointer;
+    
+}
+#btn-enviar-link:hover{
+
+    background-color: rgb(169, 228, 171);
+    transform: scale(1.02);
+    transition: 0.5s ease-in-out;
+
+}
+
+
+@keyframes fadeIn {
+
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+
+}
+
+.sucesso-ativo {
+
+    display: block !important;
+    animation: fadeIn 0.5s ease;
+
+}
+
+

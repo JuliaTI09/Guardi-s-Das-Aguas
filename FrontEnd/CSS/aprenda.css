@@ -1,0 +1,995 @@
+/*========================== 
+    VARIAVEIS DE CORES
+========================== */
+
+:root {
+
+    --roxo--:   #8e6db5;
+    --azul--:   #91a4ce;
+    --roxo2--:  #5b289e;
+    --roxo3--:  #8f73b2;
+    --roxo4--:  #9c7bc2;
+    --roxo5--:  rgb(72, 26, 110);
+    --roxo6--:  rgba(68, 34, 124, 0.911);
+    --roxo7--:  #a66cff;
+    --roxo8--:  #390266;
+    --roxo9--:  #5e3a8c;
+    --roxo10--: #604c72e1;
+    --roxo11--: #512d80;
+    --roxo12--: #3e04506c;
+    --roxo13--: #6413c0;
+
+    --fundo--:  #dedae0;
+
+    --verdeF--:  #91ff00;
+    --verdeT--:  #408811;
+    --verdeHA--: rgb(58, 255, 68);
+    --verde2--:  #2e8b57;
+    --verde3--:  #256d46;
+    --verde4--:  #08af10;
+
+    --inicio-2025--: #c48cfc;
+    --atual-2025--:  #9b4dff;
+    --inicio-2026--: #5e17c9;
+
+    --hover-suave--: #c84dff;
+    --hover-alerta--: #a000f5;
+    --hover-sirene--: #ff00d4;
+
+    --brancoA--:    aliceblue;
+    --paragrafoE--: white;
+    --paragrafoE1--: #333;
+    --tituloAF1--:  #792cff9f;
+    --tituloAF2--:  #3f7cff9a;
+    --tituloAF3--:  #15a715a6;
+
+    --cor1--: #ccc;
+    --cor2--: #555;
+    --cor3--: #e9e9e9;
+    --cor4--: #fff;
+    --cor5--: #d9534f;
+    --cor6--: #00ff00;
+
+    --preto--:  black;
+    --branco--: white;
+
+    --oTitulo--:  #1b4d5c;
+    --subtitulo--: #0f3d3e;
+    --lateral--:  #2a9d8f;
+
+}
+
+/* =========================================
+                RESET GLOBAL
+========================================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+
+    overflow-x: hidden;
+
+}
+
+body {
+
+    background: var(--fundo--);
+    justify-content: space-between;
+    overflow-x: hidden;
+    width: 100%;
+
+}
+
+
+/* =========================================
+                    MAIN
+========================================= */
+
+main {
+
+    margin-top: 80px;
+
+}
+
+.voltar {
+
+    display: flex;
+    justify-content: right;
+    text-align: right;
+
+}
+
+.imgV {
+
+    position: absolute;
+    left: 55px;
+    margin: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: #1d0f3e solid 2px;
+    border-radius: 16%;
+    background-color: #2c0c68b6;
+
+}
+
+.imgV:hover {
+
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--roxo10--);
+    border-radius: 35px;
+
+}
+
+.imgV:active {
+
+    transform: scale(0.95);
+
+}
+
+/* TÍTULO PRINCIPAL */
+
+.aprender_mais {
+
+    font-size: 38px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--verdeT--);
+    letter-spacing: 1px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+
+}
+.aprender_mais::after {
+
+    content: "";
+    display: block;
+    width: 560px;
+    max-width: 90%;
+    height: 4px;
+    margin: 10px auto 15px auto;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        var(--tituloAF1--),
+        var(--tituloAF2--),
+        var(--tituloAF3--)
+    );
+}
+
+/* GRID DE CARDS */
+
+.hero-aprender {
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.aprender-grid {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 1100px;
+
+}
+
+.card {
+
+    background-color: #6a3e8fd3;
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    color: var(--branco--);
+
+}
+
+.card p {
+
+    padding: 8px;
+
+}
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.aprender-img {
+
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 8px;
+
+}
+
+.card button {
+
+    background-color: var(--verde2--);
+    color: var(--brancoA--);
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.card button:hover {
+
+    background-color: var(--verde3--);
+
+}
+
+/* =========================================
+   CARDS DE JOGOS
+========================================= */
+
+.subtitulo-jogos {
+
+    text-align: center;
+    color: var(--cor2--);
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    padding: 0 20px;
+
+}
+
+.jogos-container {
+
+    display: flex;
+    justify-content: center;
+    padding: 0 20px 60px 20px;
+
+}
+
+.jogos-grid-dinamico {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+
+}
+
+.card-jogo {
+
+    background-color: var(--cor4--);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid transparent;
+
+}
+
+.card-jogo:hover {
+
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(91, 40, 158, 0.2);
+    border-color: var(--roxo4--);
+
+}
+
+.img-container {
+
+    position: relative;
+    width: 100%;
+    height: 180px;
+
+}
+
+.jogo-img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.tag-dificuldade {
+
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--branco--);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+
+}
+
+.tag-dificuldade.facil { 
+    
+    background-color: var(--azul--); 
+
+}
+
+.tag-dificuldade.medio   { 
+    
+    background-color: var(--verde2--); 
+
+}
+
+.tag-dificuldade.dificil { 
+    
+    background-color: var(--roxo2--); 
+
+}
+
+.jogo-info {
+
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+}
+
+.jogo-info h3 {
+
+    color: var(--oTitulo--);
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+
+}
+
+.jogo-info p {
+
+    color: var(--cor2--);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    flex-grow: 1;
+
+}
+
+.btn-jogar {
+
+    display: inline-block;
+    text-align: center;
+    background-color: var(--roxo2--);
+    color: var(--branco--);
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+
+}
+
+.btn-jogar:hover {
+
+    background-color: var(--verde2--);
+    transform: scale(1.03);
+
+}
+
+.card-jogo.bloqueado {
+
+    opacity: 0.8;
+    filter: grayscale(40%);
+
+}
+
+.card-jogo.bloqueado:hover {
+
+    transform: none;
+    border-color: transparent;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+}
+
+.btn-bloqueado {
+
+    background-color: var(--cor1--);
+    color: var(--cor2--);
+    cursor: not-allowed;
+
+}
+
+.btn-bloqueado:hover {
+
+    background-color: var(--cor1--);
+    transform: none;
+
+}
+
+
+.pagina-conteudo {
+
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+
+}
+
+.grid-conteudo {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+
+}
+
+.card-conteudo {
+
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.15);
+    transition: .3s;
+
+}
+
+.card-conteudo:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.card-conteudo img {
+
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+
+}
+
+.card-info {
+
+    padding: 20px;
+
+}
+
+.card-info h3 {
+
+    color: var(--roxo2--);
+    margin-bottom: 10px;
+
+}
+
+.card-info p {
+
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 15px;
+
+}
+
+.botoes-card {
+
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+.btn-roxo {
+
+    background: var(--roxo2--);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+
+}
+
+.btn-verde {
+
+    background: var(--verde2--);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+
+}
+
+.btn-roxo:hover,
+.btn-verde:hover {
+
+    opacity: .9;
+
+}
+
+/* PÁGINA DE ARTIGOS */
+
+.grid-conteudo {
+
+    width: min(1400px, 95%);
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+
+}
+
+/*  CARDS */
+
+.card-conteudo {
+
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+    transition: .3s ease;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.card-conteudo:hover {
+
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(91, 40, 158, .25);
+
+}
+
+.card-conteudo img {
+
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+
+}
+
+.card-info {
+
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+}
+
+.card-info h3 {
+
+    font-size: 1.4rem;
+    color: var(--roxo2--);
+    margin-bottom: 12px;
+    line-height: 1.3;
+
+}
+
+.card-info p {
+
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex: 1;
+
+}
+
+/* BOTÕES */
+
+.botoes-card {
+
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+.btn-verde,
+.btn-roxo {
+
+    text-decoration: none;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
+    font-size: .95rem;
+
+}
+
+.btn-verde {
+
+    background: #2e8b57;
+    color: white;
+
+}
+
+.btn-verde:hover {
+
+    background: #236a42;
+
+}
+
+.btn-roxo {
+
+    background: var(--roxo2--);
+    color: white;
+
+}
+
+.btn-roxo:hover {
+
+    background: #3f136f;
+
+}
+
+/* MODAL RESUMO */
+
+.modal-resumo {
+
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    padding: 20px;
+
+}
+
+.modal-resumo.hidden {
+
+    display: none;
+
+}
+
+.modal-resumo-conteudo {
+
+    background: white;
+    width: min(900px, 95%);
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    padding: 35px;
+    position: relative;
+    animation: aparecer .3s ease;
+
+}
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+        transform: scale(.9);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: scale(1);
+
+    }
+}
+
+.fechar-modal {
+
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--roxo2--);
+    color: white;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: .3s;
+
+}
+
+.fechar-modal:hover {
+
+    transform: rotate(90deg);
+
+}
+
+#conteudo-resumo h2 {
+
+    color: var(--roxo2--);
+    margin-bottom: 20px;
+    font-size: 2rem;
+
+}
+
+#conteudo-resumo p {
+
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+
+}
+
+/* TÍTULOS */
+
+
+.subtitulo-jogos {
+
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+
+}
+
+/* VOLTAR */
+
+
+.voltar {
+
+    display: flex;
+    justify-content: right;
+    text-align: right;
+
+}
+
+.imgV {
+
+    position: absolute;
+    right: 15px;
+    margin: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+.imgV:hover {
+
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--roxo10--);
+    border-radius: 35px;
+
+}
+
+.imgV:active {
+
+    transform: scale(0.95);
+
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   Breakpoints: 1024px (tablets), 768px (tablets pequenos /
+   celulares grandes), 480px (celulares)
+========================================================= */
+
+/* ---------- Telas até 1024px (tablets) ---------- */
+
+@media (max-width: 1024px) {
+
+    .aprender-grid,
+    .jogos-container,
+    .grid-conteudo {
+
+        padding-left: 15px;
+        padding-right: 15px;
+
+    }
+
+    .aprender_mais {
+
+        font-size: 32px;
+
+    }
+
+}
+
+/* ---------- Telas até 768px (tablets pequenos / celulares grandes) ---------- */
+
+@media (max-width: 768px) {
+
+    main {
+
+        margin-top: 70px;
+
+    }
+
+    .voltar {
+
+        justify-content: flex-start;
+        padding: 10px 10px 0 10px;
+
+    }
+
+    .imgV {
+
+        position: static;
+        left: auto;
+        right: auto;
+        width: 44px;
+        height: 44px;
+        margin: 0;
+
+    }
+
+    .aprender_mais {
+
+        font-size: 26px;
+        padding: 0 15px;
+
+    }
+
+    .aprender_mais::after {
+
+        width: 70%;
+
+    }
+
+    .subtitulo-jogos {
+
+        font-size: 1rem;
+        padding: 0 15px;
+        margin-bottom: 25px;
+
+    }
+
+    .aprender-grid {
+
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+
+    }
+
+    .jogos-grid-dinamico {
+
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+    }
+
+    .jogos-container {
+
+        padding: 0 15px 40px 15px;
+
+    }
+
+    .grid-conteudo {
+
+        grid-template-columns: 1fr;
+        width: 92%;
+        margin: 25px auto;
+        gap: 20px;
+
+    }
+
+    .card-jogo:hover,
+    .card-conteudo:hover,
+    .card:hover {
+
+        transform: none;
+
+    }
+
+    .jogo-info h3,
+    .card-info h3 {
+
+        font-size: 1.15rem;
+
+    }
+
+    .jogo-info p,
+    .card-info p {
+
+        font-size: 0.9rem;
+
+    }
+
+    .botoes-card {
+
+        flex-direction: column;
+
+    }
+
+    .botoes-card a,
+    .botoes-card button {
+
+        width: 100%;
+        text-align: center;
+
+    }
+
+    .modal-resumo-conteudo {
+
+        padding: 20px;
+        width: 95%;
+        max-height: 90vh;
+
+    }
+
+    #conteudo-resumo h2 {
+
+        font-size: 1.4rem;
+
+    }
+
+}
+
+/* ---------- Telas até 480px (celulares) ---------- */
+
+@media (max-width: 480px) {
+
+    .aprender_mais {
+
+        font-size: 22px;
+
+    }
+
+    .aprender_mais::after {
+
+        width: 85%;
+
+    }
+
+    .aprender-img,
+    .card-conteudo img {
+
+        height: 170px;
+
+    }
+
+    .img-container {
+
+        height: 160px;
+
+    }
+
+    .card,
+    .jogo-info,
+    .card-info {
+
+        padding: 12px;
+
+    }
+
+    .btn-jogar,
+    .btn-roxo,
+    .btn-verde {
+
+        font-size: 0.9rem;
+        padding: 10px;
+
+    }
+
+    .tag-dificuldade {
+
+        font-size: 0.7rem;
+        padding: 4px 10px;
+        top: 10px;
+        right: 10px;
+
+    }
+
+    .fechar-modal {
+
+        width: 38px;
+        height: 38px;
+        font-size: 1rem;
+        
+    }
+
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+  <head>
+
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Salve a Água</title>
+      <link rel="stylesheet" href="/Jogos/jogos_geral.css">
+      <link rel="stylesheet" href="agua.css">
+      <link rel="icon" type="image/png" href="/IMG/icon.png">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+    <!-- MENU -->
+    <div class="voltar">
+
+      <a href="/HTML/jogos.html" class="aV">
+
+        <img width="64" height="64" src="https://img.icons8.com/sf-black-filled/64/FFFFFF/left.png" alt="Uma seta apontada para esquerda" class="imgV"/>
+
+      </a>
+
+    </div>
+    <div id="menu">
+        
+      <h1>SALVE O MUNDO</h1>
+      <p class="subtitle">Colete Todo O <strong>Lixo</strong> E Salve O Meio Ambiente!</p>
+        
+      <div class="dificuldades">
+
+        <button onclick="startGame('facil')">🌱 Fácil</button>
+        <button onclick="startGame('medio')">🌊 Médio</button>
+        <button onclick="startGame('dificil')">🔥 Difícil</button>
+
+      </div>
+
+    </div>
+
+      <!-- GAME -->
+
+      <div id="game" class="hidden">
+
+        <div class="hud">
+
+          <div>⭐ Pontos: <span id="score">0</span></div>
+          <div>❤️ Vidas: <span id="lives">3</span></div>
+          <div>🌍 Nível: <span id="level">1</span></div>
+          
+        </div>
+
+        <div id="levelUpBanner" class="hidden">NÍVEL <span id="levelBannerText">2</span>!</div>
+        <div id="opsBanner" class="hidden">OPS! 🚫</div>
+
+        <div id="inventory" class="inventory-container"></div>
+        <!-- Área de Troféus -->
+        <div id="trophies" class="trophies-container"></div>
+
+        <div id="gameArea"></div>
+
+      </div>
+
+      <!-- GAME OVER -->
+
+      <div id="gameOver" class="hidden">
+
+        <div class="box">
+
+          <h2>💀 GAME OVER</h2>
+          <p>O Planeta Morreu 😭</p>
+          <button onclick="restartGame()">Tentar Novamente</button>
+
+        </div>
+
+      </div>
+
+      <!-- VITÓRIA -->
+
+      <div id="victory" class="hidden">
+
+        <div class="box oasis-box">
+
+          <h2>🌍 OÁSIS RESTAURADO!</h2>
+          <p>Você Mudou O Meio Ambiente!</p>
+          <div id="finalTrophy" class="final-trophy">🏆</div>
+          <button onclick="restartGame()">Jogar Novamente</button>
+
+        </div>
+        
+      </div>
+
+      <script src="agua.js"></script>
+
+  </body>
+
+</html>

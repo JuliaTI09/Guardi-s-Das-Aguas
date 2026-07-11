@@ -1,0 +1,477 @@
+/*==========================
+    VARIAVEIS DE CORES
+============================*/
+
+:root {
+    
+    --roxo-marca: #5b289e;
+    --roxo-hover: #44227c;
+    --texto-principal: #111827;
+    --texto-secundario: #6b7280;
+    --borda: #d1d5db;
+    --fundo-form: #ffffff;
+
+}
+
+/*========================== 
+           RESET/BODY
+========================== */
+
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+
+}
+
+body {
+
+    background-color: var(--fundo-form);
+
+}
+
+/*========================== 
+            MAIN 
+========================== */
+
+.container-principal {
+
+    display: flex;
+    min-height: 100vh;
+
+}
+
+.painel-imagem {
+
+    flex: 1;
+    position: relative;
+    background-image: url('/IMG/imgDeFundoDasPaginasDeCE.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+
+}
+
+.overlay {
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom right, rgba(91, 40, 158, 0.85), rgba(0, 0, 0, 0.7));
+    z-index: 1;
+
+}
+
+.conteudo-branding {
+
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+
+}
+
+.conteudo-branding h2 {
+
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+
+}
+
+.conteudo-branding p {
+
+    font-size: 1.1rem;
+    opacity: 0.9;
+
+}
+
+.painel-form {
+
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fundo-form);
+
+}
+
+.form-wrapper {
+
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+
+}
+
+.voltar {
+
+    margin-bottom: 25px;
+
+}
+
+.voltar a {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--texto-secundario);
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    background: transparent;
+
+}
+
+.voltar a:hover {
+
+    background-color: #f3f4f6;
+    color: var(--roxo-marca);
+    padding-left: 8px; 
+
+}
+
+.titulo {
+
+    font-size: 2rem;
+    color: var(--texto-principal);
+    margin-bottom: 8px;
+
+}
+
+.subtitulo {
+
+    color: var(--texto-secundario);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+
+}
+
+.grupo-input {
+
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+
+}
+
+.linha-dupla {
+
+    display: flex;
+    gap: 15px;
+
+}
+.linha-dupla .grupo-input {
+
+    flex: 1;
+
+}
+
+label {
+
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--texto-principal);
+    margin-bottom: 6px;
+
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    font-size: 1rem;
+    color: var(--texto-principal);
+    transition: border-color 0.2s, box-shadow 0.2s;
+
+}
+
+input:focus {
+
+    outline: none;
+    border-color: var(--roxo-marca);
+    box-shadow: 0 0 0 4px rgba(91, 40, 158, 0.1);
+
+}
+
+.input-file {
+
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+    padding: 5px 0;
+
+}
+
+#btn-cadastrar {
+
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--roxo-marca);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+}
+
+#btn-cadastrar:hover {
+
+    background-color: var(--roxo-hover);
+
+}
+
+.olho-senha {
+
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #666;
+    z-index: 10;
+            
+}
+
+.olho-senha:hover {
+
+    color: #333;
+    
+}
+
+/*=========================================
+        TABLETS (768px até 1024px)
+=========================================*/
+
+@media screen and (min-width:768px) and (max-width:1024px){
+
+    .painel-imagem{
+
+        padding:30px;
+
+    }
+
+    .conteudo-branding{
+
+        max-width:380px;
+
+    }
+
+    .conteudo-branding h2{
+
+        font-size:36px;
+
+    }
+
+    .conteudo-branding p{
+
+        font-size:18px;
+
+    }
+
+    .painel-form{
+
+        padding:30px;
+
+    }
+
+    .form-wrapper{
+
+        max-width:420px;
+        padding:30px;
+
+    }
+
+    .titulo{
+
+        font-size:32px;
+
+    }
+
+    .subtitulo{
+
+        font-size:16px;
+
+    }
+
+    input{
+
+        padding:12px;
+
+    }
+
+}
+
+/*=========================================
+     CELULARES NOVOS (376px até 767px)
+=========================================*/
+
+@media screen and (min-width:376px) and (max-width:767px){
+
+    .container-principal{
+
+        flex-direction:column;
+
+    }
+
+    .painel-imagem{
+
+        display:none;
+
+    }
+
+    .painel-form{
+
+        width:100%;
+        min-height:100vh;
+        padding:30px 20px;
+
+    }
+
+    .form-wrapper{
+
+        width:100%;
+        max-width:100%;
+        padding:0;
+
+    }
+
+    .titulo{
+
+        font-size:30px;
+
+    }
+
+    .subtitulo{
+
+        font-size:15px;
+
+    }
+
+    .linha-dupla{
+
+        flex-direction:column;
+        gap:20px;
+
+    }
+
+    input{
+
+        padding:13px;
+
+    }
+
+    #btn-cadastrar{
+
+        padding:15px;
+        font-size:17px;
+
+    }
+
+}
+
+/*=========================================
+      CELULARES ANTIGOS (até 375px)
+=========================================*/
+
+@media screen and (max-width:375px){
+
+    .container-principal{
+
+        flex-direction:column;
+
+    }
+
+    .painel-imagem{
+
+        display:none;
+
+    }
+
+    .painel-form{
+
+        width:100%;
+        min-height:100vh;
+        padding:20px 15px;
+
+    }
+
+    .form-wrapper{
+
+        width:100%;
+        padding:0;
+
+    }
+
+    .voltar{
+
+        margin-bottom:20px;
+
+    }
+
+    .voltar a{
+
+        font-size:14px;
+
+    }
+
+    .titulo{
+
+        font-size:26px;
+
+    }
+
+    .subtitulo{
+
+        font-size:14px;
+
+    }
+
+    .linha-dupla{
+
+        flex-direction:column;
+        gap:15px;
+
+    }
+
+    label{
+
+        font-size:14px;
+
+    }
+
+    input{
+
+        padding:12px;
+        font-size:15px;
+
+    }
+
+    #btn-cadastrar{
+
+        padding:14px;
+        font-size:16px;
+
+    }
+
+}

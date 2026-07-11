@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <link rel="icon" type="image/png" href="/IMG/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/Jogos/jogos_geral.css">
+    <title>Show do Saneamento | BIONOVA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  </head>
+  
+  <body>
+
+    <div class="voltar">
+
+      <a href="/HTML/jogos.html" class="aV">
+          <img width="64" height="64" src="https://img.icons8.com/sf-black-filled/64/FFFFFF/left.png" alt="Uma seta apontada para esquerda" class="imgV"/>
+      </a>
+
+    </div>
+
+    <div class="brandtag">BIONOVA · EDUCAÇÃO AMBIENTAL</div>
+      
+      <div class="title-wrap">
+
+        <h1>Show do <span>Saneamento</span> 🎤</h1>
+        <p class="subtitle">Responda rápido, mantenha a sequência de acertos e vire o destaque do ranking BIONOVA.</p>
+
+      </div>
+
+      <div class="screen active" id="screen-start">
+
+        <div class="card-panel">
+
+          <h3 style="text-align:center;">Escolha sua categoria</h3>
+          <div class="cat-grid">
+
+            <div class="cat-btn" data-cat="saude"><span class="ic">❤️</span><b>Saúde</b><small>8 perguntas</small></div>
+            <div class="cat-btn" data-cat="saneamento"><span class="ic">🚰</span><b>Saneamento</b><small>8 perguntas</small></div>
+            <div class="cat-btn" data-cat="ambiente"><span class="ic">🌱</span><b>Meio Ambiente</b><small>8 perguntas</small></div>
+            <div class="cat-btn" data-cat="misto"><span class="ic">🎲</span><b>Tudo Misturado</b><small>10 perguntas</small></div>
+          
+          </div>
+
+          <button class="start-btn" id="btnStart" disabled>Selecione uma categoria</button>
+        
+        </div>
+      
+      </div>
+
+      <div class="screen" id="screen-game">
+        
+        <div class="hud">
+          
+          <div class="pill">❓ Pergunta <b id="qIndexVal">1</b>/<span id="qTotalVal">8</span></div>
+          <div class="pill">⭐ Pontos <b id="scoreVal">0</b></div>
+          <div class="pill streak-pill">🔥 Sequência <b id="streakVal">0</b></div>
+          <div class="pill hearts" id="heartsVal">❤️❤️❤️</div>
+        
+        </div>
+        <div class="timer-bar-bg"><div class="timer-bar-fill" id="timerFill"></div></div>
+        <div class="question-panel">
+          
+          <div class="q-eyebrow" id="qCatLabel">SAÚDE</div>
+          <div class="q-text" id="qText"></div>
+          <div class="opts-grid" id="optsGrid"></div>
+          <div class="feedback-line" id="feedbackLine"></div>
+          <div class="next-wrap" id="nextWrap" style="display:none;">
+            
+            <button class="btn-next" id="btnNext">Próxima pergunta →</button>
+          
+          </div>
+        
+        </div>
+      
+      </div>
+
+      <div class="screen" id="screen-end">
+        
+        <div class="card-panel">
+          
+          <div class="result-icon" id="resultIcon">🏆</div>
+          <div class="result-title" id="resultTitle">Show concluído!</div>
+          <div class="result-sub" id="resultSub"></div>
+          <div class="score-box">
+           
+            <div class="score-item"><div class="num" id="finalScore">0</div><div class="lbl">Pontos</div></div>
+            <div class="score-item"><div class="num" id="finalCorrect">0</div><div class="lbl">Acertos</div></div>
+            <div class="score-item"><div class="num" id="finalBestStreak">0</div><div class="lbl">Melhor sequência</div></div>
+          
+          </div>
+          <div class="name-row" id="nameRow">
+           
+            <input type="text" id="playerName" maxlength="18" placeholder="Seu nome para o ranking">
+            <button class="btn-primary" id="btnSaveScore">Salvar</button>
+          
+          </div>
+          <h3 style="text-align:center; font-size:15px; opacity:0.85; margin-bottom:10px;">🏅 Ranking Geral — BIONOVA</h3>
+          <div class="leaderboard" id="leaderboardBox"></div>
+          <div class="end-actions">
+            
+            <button class="btn-primary" id="btnPlayAgain">Jogar novamente</button>
+          
+          </div>
+        
+        </div>
+      
+      </div>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>

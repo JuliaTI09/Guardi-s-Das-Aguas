@@ -1,0 +1,51 @@
+* {
+
+     font-family: 'Inter', sans-serif;
+
+}
+
+/* ==========================================
+   VOLTAR
+========================================== */
+
+main {
+    margin-top: 80px;
+}
+
+.voltar {
+
+    display: flex;
+    justify-content: right;
+    text-align: right;
+
+
+}
+
+.imgV {
+
+    position: absolute;
+    left: 55px;
+    top: 65px;
+    margin: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: #1d0f3e solid 2px;
+    border-radius: 16%;
+    background-color: #2c0c68b6;
+ 
+}
+
+.imgV:hover {
+
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--roxo10--);
+    border-radius: 35px;
+
+}
+
+.imgV:active {
+
+    transform: scale(0.95);
+
+}
+
