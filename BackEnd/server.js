@@ -27,17 +27,16 @@ const Usuario = require('./models/Usuario');
 // ==========================================
 // ROTAS ESTÁTICAS HÍBRIDAS (Render + Local)
 // ==========================================
-// 1. Libera o CSS, Imagens e JS (Caminhos absolutos do front)
-app.use('/FrontEnd', express.static(path.join(__dirname, '../FrontEnd')));
 
-// 2. Libera a navegação direta entre as páginas HTML (Caminhos relativos)
-app.use(express.static(path.join(__dirname, '../FrontEnd/HTML')));
+app.use('/FrontEnd', express.static(path.join(__dirname, '../Front-end')));
+
+// Libera a navegação direta entre as páginas HTML
+app.use(express.static(path.join(__dirname, '../Front-end/HTML')));
 
 // Rota inicial de verificação (Entrega o index)
 app.get('/', (req, res) => {
-    res.sendFile(path.join(__dirname, '../FrontEnd/HTML/index.html'));
+    res.sendFile(path.join(__dirname, '../Front-end/HTML/index.html'));
 });
-
 // ==========================================
 // ROTA DE CADASTRO (REGISTRO DE IDENTIDADE)
 // ==========================================
