@@ -25,10 +25,13 @@ mongoose.connect(process.env.MONGO_URI)
     .catch((erro) => console.error('🔴 Erro crítico ao conectar no MongoDB:', erro));
     const Usuario = require('./models/Usuario');
 // Rota inicial de verificação
-app.get('/', (req, res) => {
-    res.send('Servidor Guardiãs das Águas: Online');
-});
+// 1. O '../' faz o servidor sair da pasta BackEnd e liberar o FrontEnd
+app.use(express.static(path.join(__dirname, '../FrontEnd')));
 
+// 2. Entrega o arquivo index.html exato que você me mostrou na foto
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, '../FrontEnd/HTML/index.html'));
+});
 // Ligar o servidor
 const PORTA = 3000;
 // ==========================================
