@@ -34,12 +34,13 @@ formCadastro?.addEventListener('submit', async (event) => {
     }
 
     try {
-        const resposta = await fetch('http://127.0.0.1:3000/api/registro', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            // Se houver foto, ela vai junto no pacote, expandindo o modelo de dados
-            body: JSON.stringify({ nome, email, senha, foto: fotoBase64 }) 
-        });
+    // O caminho fica dinâmico para a nuvem ou pro seu PC
+    const resposta = await fetch('/api/registro', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        // Se houver foto, ela vai junto no pacote
+        body: JSON.stringify({ nome, email, senha, foto: fotoBase64 }) 
+    });
 
         const dados = await resposta.json();
 

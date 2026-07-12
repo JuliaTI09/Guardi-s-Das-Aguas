@@ -12,12 +12,12 @@ formEntrar?.addEventListener('submit', async (event) => {
     const senha = document.getElementById('senha').value;
 
     try {
-        // 2. Dispara a requisição para o seu Servidor
-        const resposta = await fetch('http://127.0.0.1:3000/api/login', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ email, senha })
-        });
+    // 2. Dispara a requisição para o seu Servidor (Agora relativo!)
+    const resposta = await fetch('/api/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, senha })
+    });
 
         const dados = await resposta.json();
 

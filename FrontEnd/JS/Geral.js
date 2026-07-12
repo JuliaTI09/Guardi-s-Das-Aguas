@@ -96,7 +96,7 @@ async function renderizarPerfil() {
     if (!token) return; 
 
     try {
-        const resposta = await fetch('http://127.0.0.1:3000/api/perfil', {
+        const resposta = await fetch('/api/perfil', {
             method: 'GET',
             headers: {
                 'Content-Type': 'application/json',
@@ -172,7 +172,7 @@ elementos.btnSalvar?.addEventListener('click', async () => {
     const token = localStorage.getItem('guardias_token');
     
     try {
-        const resposta = await fetch('http://127.0.0.1:3000/api/perfil', {
+        const resposta = await fetch('/api/perfil', {
             method: 'PUT',
             headers: {
                 'Content-Type': 'application/json',
