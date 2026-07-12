@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiãs das Águas - Faça o seu Login</title>
+    <link rel="stylesheet" href="/FrontEnd/CSS/entrar.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="/FrontEnd/IMG/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="container-principal">
+
+        <!-- Imagem e Branding -->
+        <section class="painel-imagem">
+            <div class="overlay"></div>
+            <div class="conteudo-branding">
+            
+                <h2>Bem-vindo de volta.</h2>
+                <p>Acesse a plataforma BioNova para continuar protegendo nossas águas.</p>
+            </div>
+        </section>
+
+        <!-- Formulário -->
+        <section class="painel-form">
+            <div class="form-wrapper">
+
+                <div class="voltar">
+                    <a href="index.html" title="Voltar para o Início">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="19" y1="12" x2="5" y2="12"></line>
+                            <polyline points="12 19 5 12 12 5"></polyline>
+                        </svg>
+                        Voltar
+                    </a>
+                </div>
+
+                <h1 class="titulo">Acessar sua conta</h1>
+                <p class="subtitulo">Insira suas credenciais para entrar no sistema.</p>
+
+            <form action="" method="post">
+                <div class="grupo-input">
+                    <label for="login">E-mail</label>
+                    <input type="email" name="login" id="login" placeholder="exemplo@email.com" required>
+                </div>
+
+                <div class="grupo-input">
+                    <div class="label-com-link">
+                        <label for="senha">Senha</label>
+                        <a href="/FrontEnd/HTML/esqueceusenha.html" class="link-esqueceu">Esqueceu a senha?</a>
+                    </div>
+                    <div class="campo-senha">
+                        <input type="password" name="senha" id="senha" placeholder="••••••••" required>
+                        <i class="fa-regular fa-eye-slash olho-senha" id="toggleSenha"></i>
+                    </div>
+                </div>
+
+                <button type="submit" id="btn-entrar">Entrar</button>
+
+                <p class="texto-rodape">
+                    Não tem uma conta? <a href="cadastro.html">Cadastre-se aqui</a>
+                </p>
+            </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/FrontEnd/JS/entrar.js"></script>
+</body>
+
+</html>

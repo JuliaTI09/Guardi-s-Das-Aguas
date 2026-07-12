@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>Cidade Sustentável | BIONOVA</title>
+    <link rel="icon" type="image/png" href="/FrontEnd/IMG/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/FrontEnd/Jogos/jogos_geral.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+  </head>
+
+    <body>
+
+    <div class="voltar">
+
+        <a href="/FrontEnd/HTML/jogos.html" class="aV">
+            <img width="64" height="64" src="https://img.icons8.com/sf-black-filled/64/FFFFFF/left.png" alt="Uma seta apontada para esquerda" class="imgV"/>
+        </a>
+
+    </div>
+    <div class="brandtag">BIONOVA · EDUCAÇÃO AMBIENTAL</div>
+    <div class="title-wrap">
+      
+      <h1>Cidade <span>Sustentável</span> 🏙️</h1>
+      <p class="subtitle">Construa uma cidade equilibrada entre saúde, saneamento e sustentabilidade ao longo de 10 turnos.</p>
+
+    </div>
+    <div class="screen active" id="screen-start">
+
+      <div class="card-panel">
+
+        <h3 style="text-align:center; font-size:20px; margin-bottom:15px;">Como jogar</h3>
+        <div class="rules-grid">
+
+          <div class="rule-item"><b>💰 BioCoins</b>Use sua verba para construir nos lotes do mapa. Construções geram benefícios e, algumas, renda extra por turno.</div>
+          <div class="rule-item"><b>📊 3 Indicadores</b>Equilibre Saúde, Saneamento e Sustentabilidade. Eventos aleatórios testam o quão preparada sua cidade está.</div>
+          <div class="rule-item"><b>🏁 10 Turnos</b>Ao final, sua pontuação reflete o quão saudável, limpa e sustentável ficou a sua cidade.</div>
+        
+        </div>
+
+        <button class="start-btn" id="btnStart">Fundar minha cidade</button>
+
+      </div>
+
+    </div>
+
+    <div class="screen" id="screen-game">
+
+      <div class="hud">
+
+        <div class="pill">🔄 Turno <b id="turnVal">1</b>/10</div>
+        <div class="pill">💰 <b id="coinsVal">150</b> BioCoins</div>
+        <div class="pill">📈 Renda/turno: <b id="incomeVal">15</b></div>
+
+      </div>
+
+      <div class="meters">
+
+        <div class="meter-box"><div class="meter-label"><span>❤️ Saúde</span><span id="saudeNum">50</span></div><div class="meter-bar"><div class="meter-fill fill-saude" id="saudeBar" style="width:50%"></div></div></div>
+        <div class="meter-box"><div class="meter-label"><span>🚰 Saneamento</span><span id="sanNum">50</span></div><div class="meter-bar"><div class="meter-fill fill-san" id="sanBar" style="width:50%"></div></div></div>
+        <div class="meter-box"><div class="meter-label"><span>🌱 Sustentabilidade</span><span id="sustNum">50</span></div><div class="meter-bar"><div class="meter-fill fill-sust" id="sustBar" style="width:50%"></div></div></div>
+      
+      </div>
+
+      <div class="event-banner" id="eventBanner">Bem-vindo, prefeito! Selecione um lote vazio para começar a construir.</div>
+
+      <div class="layout">
+
+        <div class="grid-panel">
+
+          <div class="city-grid" id="cityGrid"></div>
+
+        </div>
+        <div class="build-panel" id="buildPanel">
+
+          <h3>SELECIONE UM LOTE NO MAPA</h3>
+          <div class="empty-hint">Clique em um quadrado vazio do mapa para ver as opções de construção.</div>
+
+        </div>
+
+      </div>
+      <div class="actions-row">
+
+        <button class="btn btn-advance" id="btnAdvance">⏭️ Avançar Turno</button>
+
+      </div>
+
+    </div>
+    <div class="screen" id="screen-end">
+
+      <div class="card-panel">
+
+        <div class="result-icon" id="resultIcon">🏆</div>
+        <div class="result-title" id="resultTitle">Sua cidade está pronta!</div>
+        <div class="result-sub" id="resultSub"></div>
+        <div class="score-box">
+
+          <div class="score-item"><div class="num" id="finalScore">0</div><div class="lbl">Pontos</div></div>
+          <div class="score-item"><div class="num" id="finalAvg">0</div><div class="lbl">Média indicadores</div></div>
+          <div class="score-item"><div class="num" id="finalBuildings">0</div><div class="lbl">Construções</div></div>
+
+        </div>
+        <div class="name-row" id="nameRow">
+
+          <input type="text" id="playerName" maxlength="18" placeholder="Seu nome para o ranking">
+          <button class="btn btn-primary" id="btnSaveScore">Salvar</button>
+
+        </div>
+
+        <h3 style="text-align:center; font-size:18px; opacity:0.85; margin-bottom:15px;">🏅 Ranking Geral — BIONOVA</h3>
+        <div class="leaderboard" id="leaderboardBox"></div>
+        <div class="end-actions">
+
+          <button class="btn btn-primary" id="btnPlayAgain">Fundar nova cidade</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  <script src="script.js"></script>
+  </body>
+</html>

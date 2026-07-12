@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <link rel="icon" type="image/png" href="/FrontEnd/IMG/icon.png">
+    <title>EcoMemória | BIONOVA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/FrontEnd/Jogos/jogos_geral.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+  </head>
+
+  <body>
+
+    <div class="voltar">
+
+        <a href="/FrontEnd/HTML/jogos.html" class="aV">
+            <img width="64" height="64" src="https://img.icons8.com/sf-black-filled/64/FFFFFF/left.png" alt="Uma seta apontada para esquerda" class="imgV"/>
+        </a>
+
+    </div>
+
+    <div class="brandtag">BIONOVA · EDUCAÇÃO AMBIENTAL</div>
+    <div class="title-wrap">
+
+      <h1>Eco<span>Memória</span> 🧠</h1>
+      <p class="subtitle">Combine cada ícone com o fato correto sobre saúde, saneamento e meio ambiente.</p>
+
+    </div>
+    <div class="screen active" id="screen-start">
+
+      <div class="card-panel">
+
+        <h3 style="text-align:center;">Escolha a dificuldade</h3>
+        <p style="text-align:center; color:var(--lilac-light); font-size:14px; margin-top:6px;">Mais pares significam mais desafio e mais pontos por acerto.</p>
+        <div class="diff-grid">
+
+          <div class="diff-btn" data-pairs="6" data-cols="4" data-label="Fácil"><b>🌱 Fácil</b><small>6 pares</small></div>
+          <div class="diff-btn" data-pairs="8" data-cols="4" data-label="Médio"><b>💧 Médio</b><small>8 pares</small></div>
+          <div class="diff-btn" data-pairs="10" data-cols="5" data-label="Difícil"><b>⚡ Difícil</b><small>10 pares</small></div>
+        
+        </div>
+
+        <button class="start-btn" id="btnStart" disabled>Selecione uma dificuldade</button>
+
+      </div>
+
+    </div>
+
+    <div class="screen" id="screen-game">
+
+      <div class="hud">
+
+        <div class="pill">🔁 Jogadas <b id="movesVal">0</b></div>
+        <div class="pill">⏱️ Tempo <b id="timeVal">00:00</b></div>
+        <div class="pill">✅ Pares <b id="pairsVal">0</b>/<span id="pairsTotal">0</span></div>
+
+      </div>
+
+      <div class="fact-banner" id="factBanner"></div>
+      <div class="board" id="board"></div>
+      <div class="actions-row">
+
+        <button class="btn" id="btnRestart">🔄 Reiniciar partida</button>
+        <button class="btn" id="btnChangeDiff">🎛️ Mudar dificuldade</button>
+
+      </div>
+
+    </div>
+    <div class="screen" id="screen-end">
+
+      <div class="card-panel">
+
+        <div class="result-icon">🏆</div>
+        <div class="result-title">Parabéns, você concluiu o EcoMemória!</div>
+        <div class="result-sub" id="resultSub"></div>
+        <div class="stars" id="starsBox"></div>
+        <div class="score-box">
+
+          <div class="score-item"><div class="num" id="finalScore">0</div><div class="lbl">Pontos</div></div>
+          <div class="score-item"><div class="num" id="finalMoves">0</div><div class="lbl">Jogadas</div></div>
+          <div class="score-item"><div class="num" id="finalTime">0s</div><div class="lbl">Tempo</div></div>
+
+        </div>
+
+        <div class="name-row" id="nameRow">
+
+          <input type="text" id="playerName" maxlength="18" placeholder="Seu nome para o ranking">
+          <button class="btn btn-primary" id="btnSaveScore">Salvar</button>
+
+        </div>
+
+        <h3 style="text-align:center; font-size:15px; opacity:0.85; margin-bottom:10px;">🏅 Ranking Geral — BIONOVA</h3>
+        <div class="leaderboard" id="leaderboardBox"></div>
+        <div class="end-actions">
+
+          <button class="btn btn-primary" id="btnPlayAgain">Jogar novamente</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  <script src="script.js"></script>
+
+  </body>
+
+</html>

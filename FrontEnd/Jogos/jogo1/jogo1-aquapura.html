@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <link rel="icon" type="image/png" href="/FrontEnd/IMG/icon.png">
+    <title>AquaPura | BIONOVA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/FrontEnd/Jogos/jogos_geral.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  </head>
+  
+  <body>
+
+    <div class="voltar">
+
+        <a href="/FrontEnd/HTML/jogos.html" class="aV">
+            <img width="64" height="64" src="https://img.icons8.com/sf-black-filled/64/FFFFFF/left.png" alt="Uma seta apontada para esquerda" class="imgV"/>
+        </a>
+
+    </div>
+    <div class="brandtag">BIONOVA · EDUCAÇÃO AMBIENTAL</div>
+    <div class="title-wrap">
+
+      <h1>Aqua<span>Pura</span> 💧</h1>
+      <p class="subtitle">Organize as etapas corretas de tratamento de água antes que o tempo acabe e leve água potável para a comunidade.</p>
+
+    </div>
+
+    <!-- START SCREEN -->
+
+    <div class="screen active" id="screen-start">
+
+      <div class="card-panel">
+
+        <h3 style="text-align:center; margin-bottom:6px;">Escolha a dificuldade</h3>
+        <p style="text-align:center; color:var(--lilac-light); font-size:14px; margin-top:6px;">Quanto maior a dificuldade, menos tempo você tem para montar a 
+          sequência correta.</p>
+        <div class="diff-grid">
+
+          <div class="diff-btn" data-time="120" data-label="Fácil"><b>🌱 Fácil</b><small>120 segundos</small></div>
+          <div class="diff-btn" data-time="80" data-label="Médio"><b>💧 Médio</b><small>80 segundos</small></div>
+          <div class="diff-btn" data-time="50" data-label="Difícil"><b>⚡ Difícil</b><small>50 segundos</small></div>
+
+        </div>
+    
+        <button class="start-btn" id="btnStart" disabled>Selecione uma dificuldade</button>
+
+      </div>
+
+    </div>
+
+    <!-- GAME SCREEN -->
+
+    <div class="screen" id="screen-game">
+
+      <div class="hud">
+
+        <div class="pill">⏱️ <b id="timerVal">00</b>s</div>
+        <div class="pill">🎯 Acertos <b id="correctCount">0</b>/6</div>
+        <div class="pill" id="diffPill">Dificuldade: -</div>
+
+      </div>
+
+      <div class="game-area">
+
+        <div class="pipe-panel">
+
+          <div class="pipe-title">ESTAÇÃO DE TRATAMENTO — MONTE A SEQUÊNCIA</div>
+          <div class="water-tank" id="waterTank"></div>
+          <div id="slotsContainer"></div>
+
+        </div>
+        <div class="pool-panel">
+
+          <div class="pool-title">ETAPAS DISPONÍVEIS — CLIQUE PARA SELECIONAR</div>
+          <div class="pool-grid" id="poolContainer"></div>
+
+        </div>
+
+      </div>
+
+      <div class="actions-row">
+
+        <button class="btn btn-check" id="btnCheck">✅ Verificar Tratamento</button>
+        <button class="btn btn-reset" id="btnReset">🔄 Reembaralhar</button>
+
+      </div>
+
+      <div class="feedback-msg" id="feedbackMsg"></div>
+
+    </div>
+
+    <!-- END SCREEN -->
+
+    <div class="screen" id="screen-end">
+
+      <div class="card-panel">
+
+        <div class="result-icon" id="resultIcon">🏆</div>
+        <div class="result-title" id="resultTitle">Água tratada com sucesso!</div>
+        <div class="result-sub" id="resultSub"></div>
+
+        <div class="score-box">
+
+          <div class="score-item"><div class="num" id="finalScore">0</div><div class="lbl">Pontos</div></div>
+          <div class="score-item"><div class="num" id="finalErrors">0</div><div class="lbl">Erros</div></div>
+          <div class="score-item"><div class="num" id="finalTime">0s</div><div class="lbl">Tempo usado</div></div>
+
+        </div>
+        <div class="name-row" id="nameRow">
+
+          <input type="text" id="playerName" maxlength="18" placeholder="Seu nome para o ranking">
+          <button class="btn btn-primary" id="btnSaveScore">Salvar</button>
+
+        </div>
+
+        <h3 style="text-align:center; font-size:15px; opacity:0.85; margin-bottom:10px;">🏅 Ranking Geral — BIONOVA</h3>
+        <div class="leaderboard" id="leaderboardBox"></div>
+        <div class="end-actions">
+
+          <button class="btn btn-primary" id="btnPlayAgain">Jogar novamente</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>

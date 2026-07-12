@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Guardiãs das Águas - Central de Artigos</title>
+        <link rel="stylesheet" href="/FrontEnd/CSS/aprenda.css">
+        <link rel="stylesheet" href="/FrontEnd/CSS/geral.css">
+        <link rel="icon" type="image/png" href="/FrontEnd/IMG/icon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <header class="cabecario">
+
+            <img src="/FrontEnd/IMG/logoGuardiasHeader.png" alt="Logotipo do projeto Guardiãs das Águas" class="logoGAH">
+            <div class="menu_hamburguer" id="btn-hamburguer">
+
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+
+            </div>
+
+            <nav class="navegacao">
+
+                <div class="fundo-escuro" id="overlay-menu"></div>
+
+                <ul id="menu-lista">
+
+                    <li class="perfil-topo-menu">
+
+                        <button id="btn-abrir-perfil">
+
+                            <img src="/FrontEnd/IMG/usuarioAnonimo.png" alt="Imagem de perfil do usuário no menu de navegação"
+                                class="foto-perfil-menu">
+
+                            <span class="nome-perfil-menu">Meu Perfil</span>
+
+                        </button>
+
+                    </li>
+                    <li><a href="/FrontEnd/HTML/inicial.html">Início</a></li>
+                    <li><a href="/FrontEnd/HTML/projeto.html">Sobre o projeto</a></li>
+                    <li><a href="/FrontEnd/HTML/unidades.html">Unidades</a></li>
+                    <li class="link-destaque"><a href="/FrontEnd/HTML/mulheres-historia.html">Mulheres na História</a></li>
+
+                    <li class="menu-dropdown">
+
+                        <a href="#" class="dropdown-toggle" id="btn-materiais"> Destaques do Projeto<span class="setinha">&#9662;</span></a>
+
+                            <ul class="submenu">
+
+                                <li><a href="/FrontEnd/HTML/noticias.html">Notícias</a></li>
+                                <li><a href="/FrontEnd/HTML/premicacao.html">Nossas Premiações</a></li>
+                                <li><a href="/FrontEnd/HTML/midia.html">Fotos do Projeto</a></li>
+
+                            </ul>
+
+                    </li>
+                            
+                    <li class="link-destaque"><a href="/FrontEnd/HTML/aprendenda-meio-ambiente.html">Meio Ambiente</a></li>
+                    <li><a href="/FrontEnd/HTML/contato-denuncia.html">Denúncia</a></li>
+
+                </ul>
+
+            </nav>
+
+            <div class="perfil-header">
+
+                <button id="btn-abrir-perfil-header">
+
+                    <img src="/FrontEnd/IMG/usuarioAnonimo.png" alt="Ícone de acesso rápido ao perfil do usuário"
+                        class="foto-perfil-header" width="48" height="48">
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <main>
+
+            <div class="voltar">
+
+                <a href="/FrontEnd/HTML/aprendenda-meio-ambiente.html" class="aV">
+
+                    <img width="64" height="64"
+                        src="https://img.icons8.com/sf-black-filled/64/FFFFFF/left.png"
+                        alt="Ícone de seta apontando para a esquerda para retornar à página anterior"
+                        class="imgV" />
+
+                </a>
+
+            </div>
+
+            <h1 class="aprender_mais">Central de Artigos</h1>
+
+            <p class="subtitulo-jogos">
+                Escolha um resumo ou um artigo!
+            </p>
+
+            <section class="grid-conteudo">
+
+                <!-- Artigo 1 -->
+
+                <article class="card-conteudo">
+
+                    <img
+                        src="/FrontEnd/IMG/capaDosArtigos.png"
+                        alt="Capa ilustrativa do artigo sobre como a sociedade enxerga o meio ambiente e a água">
+
+                    <div class="card-info">
+
+                        <h3>Como a Sociedade Enxerga o Meio Ambiente e a Água</h3>
+
+                        <p>
+                            Estudo realizado em Florianópolis analisa as principais ideias que as pessoas associam ao meio ambiente e à água, destacando 
+                            natureza, saúde e qualidade de vida.
+                        </p>
+
+                        <div class="botoes-card">
+
+                            <button class="btn-verde" onclick="abrirResumo('artigo1')"> Ler Resumo</button>
+
+                            <a href="https://www.scielo.br/j/pcp/a/JB3PJ6RFGrvdMkywFMsR59M/?lang=pt&format=html"
+                                target="_blank"
+                                class="btn-roxo">
+                                Artigo Completo
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Artigo 2 -->
+
+                <article class="card-conteudo">
+
+                    <img
+                        src="/FrontEnd/IMG/capaDosArtigos2.png"
+                        alt="Capa ilustrativa do artigo sobre educação ambiental e sustentabilidade nas escolas">
+
+                    <div class="card-info">
+
+                        <h3>Educação Ambiental e Sustentabilidade nas Escolas</h3>
+
+                        <p>
+                            O artigo mostra como a educação ambiental pode formar cidadãos mais conscientes e
+                             contribuir para a construção de uma sociedade sustentável.
+                        </p>
+
+                        <div class="botoes-card">
+
+                            <button class="btn-verde"
+                                onclick="abrirResumo('artigo2')">
+                                Ler Resumo
+                            </button>
+
+                            <a href="/FrontEnd/PDF/arquivo 6.pdf"
+                                target="_blank"
+                                class="btn-roxo">
+                                PDF
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Artigo 3 -->
+
+                <article class="card-conteudo">
+
+                    <img
+                        src="/FrontEnd/IMG/capaDosArtigos3.png"
+                        alt="Capa ilustrativa do artigo sobre percepções da sociedade sobre o meio ambiente e recursos hídricos">
+
+                    <div class="card-info">
+
+                        <h3>Percepções Sobre Meio Ambiente e Recursos Hídricos</h3>
+
+                        <p>
+                            Pesquisa investiga como a população percebe o meio ambiente e a importância da água no cotidiano,
+                             além das preocupações com poluição e desperdício.
+                        </p>
+
+                        <div class="botoes-card">
+
+                            <button class="btn-verde"
+                                onclick="abrirResumo('artigo3')">
+                                Ler Resumo
+                            </button>
+
+                            <a href="https://www.scielo.br/j/pcp/a/JB3PJ6RFGrvdMkywFMsR59M/?lang=pt&format=html"
+                                target="_blank"
+                                class="btn-roxo">
+                                Artigo Completo
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Artigo 5 -->
+
+                <article class="card-conteudo">
+
+                    <img
+                        src="/FrontEnd/IMG/capaDosArtigos4.png"
+                        alt="Capa ilustrativa do estudo sobre educação ambiental e a preservação da biodiversidade">
+
+                    <div class="card-info">
+
+                        <h3>Educação Ambiental e Preservação da Biodiversidade</h3>
+
+                        <p>
+                            Estudo analisa o conhecimento de estudantes sobre biodiversidade e destaca a importância de atividades 
+                            práticas para fortalecer a preservação ambiental.
+                        </p>
+
+                        <div class="botoes-card">
+
+                            <button class="btn-verde"
+                                onclick="abrirResumo('artigo5')">
+                                Ler Resumo
+                            </button>
+
+                            <a href="https://periodicos.unifesp.br/index.php/revbea/article/view/13415"
+                                target="_blank"
+                                class="btn-roxo">
+                                Artigo Completo
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Artigo 6 -->
+
+                <article class="card-conteudo">
+
+                    <img
+                        src="/FrontEnd/IMG/capaDosArtigos5.png"
+                        alt="Capa ilustrativa do artigo sobre as causas e desafios do desmatamento no Brasil">
+
+                    <div class="card-info">
+
+                        <h3>Desmatamento no Brasil: Causas e Desafios</h3>
+
+                        <p>
+                            O artigo discute os fatores econômicos e sociais ligados ao desmatamento e os desafios para 
+                            equilibrar desenvolvimento e preservação ambiental.
+                        </p>
+
+                        <div class="botoes-card">
+
+                            <button class="btn-verde"
+                                onclick="abrirResumo('artigo6')">
+                                Ler Resumo
+                            </button>
+
+                            <a href="https://doi.org/10.1590/S0103-20032012000100007"
+                                target="_blank"
+                                class="btn-roxo">
+                                Artigo Completo
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                  <!-- Artigo 7 -->
+
+                <article class="card-conteudo">
+
+                    <img
+                        src="/FrontEnd/IMG/capaDosArtigos6.png"
+                        alt="Capa ilustrativa do estudo abordando energias renováveis e um futuro sustentável">
+
+                    <div class="card-info">
+
+                        <h3>Energias Renováveis e o Futuro Sustentável</h3>
+
+                        <p>
+                            O estudo apresenta os benefícios e desafios das energias renováveis como alternativa para reduzir
+                             impactos ambientais e combater as mudanças climáticas.
+                        </p>
+
+                        <div class="botoes-card">
+
+                            <button class="btn-verde"
+                                onclick="abrirResumo('artigo7')">
+                                Ler Resumo
+                            </button>
+
+                            <a href="/FrontEnd/PDF/arquivo1.pdf"
+                                target="_blank"
+                                class="btn-roxo">
+                                PDF
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <div id="modal-resumo" class="modal-resumo hidden">
+
+                <div class="modal-resumo-conteudo">
+
+                    <button class="fechar-modal"
+                        onclick="fecharResumo()">
+
+                        ✕
+
+                    </button>
+
+                    <div id="conteudo-resumo"></div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+         <div id="avisos-acessibilidade" aria-live="polite" class="sr-only"></div>
+
+         <footer class="rodape">
+
+                <p class="pF"> &copy; Direitos preservados ao projeto Guardiãs das Águas e a empresa BioNova pela <a
+                        href="https://www.gov.br/esporte/pt-br/acesso-a-informacao/lgpd" class="LGPD">LGPD</a></p>
+                <p class="pF">Nos acompanhe:</p>
+
+                <div class="iconsC">
+
+                    <a href="https://www.youtube.com/@leatoxufu4347" target="_blank" class="icons">
+
+                        <img width="32" height="32" src="https://img.icons8.com/badges/48/youtube-play.png" alt="Logotipo do YouTube"/>
+
+                    </a>
+
+                    <a href="https://www.instagram.com/guardias.aguas?igsh=MWxxczNoejc0NzQ3bA%3D%3D" target="_blank" class="icons">
+
+                        <img width="32" height="32" src="https://img.icons8.com/badges/48/instagram-new.png" alt="Logotipo do Instagram"/>
+
+                    </a>
+
+                    <a href="https://www.tiktok.com/@guardias.aguas?_r=1&_t=ZS-96PNzYEaYsq" target="_blank" class="icons">
+
+                        <img width="32" height="32" src="https://img.icons8.com/badges/48/tiktok.png" 
+                                alt="Logotipo do TikTok"/>
+
+                    </a>
+
+                    
+                    <a href="https://open.spotify.com/playlist/1Vkzg5ApBOrj02JJZpiADG?si=699aa60192b54490&nd=1&dlsi=0bb5698dc8504036" target="_blank" class="icons">
+
+                            <img width="32" height="32" src="https://img.icons8.com/badges/48/spotify.png"
+                                alt="Logotipo do Spotify"/>
+
+                    </a>
+
+                </div>
+
+            </footer>
+
+            <!-- MODAL DE PERFIL -->
+
+                <div
+                id="modal-perfil"
+                class="modal-container oculto"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="titulo-perfil"
+            >
+
+                <div class="modal-conteudo">
+
+                    <button class="btn-fechar" id="fechar-perfil" aria-label="Fechar perfil"> &times; </button>
+
+                    <div class="perfil-cabecalho">
+
+                        <img
+
+                            src="https://placehold.co/150x150/91a4ce/ffffff?text=User"
+                            alt="Foto de perfil em tamanho expandido do usuário atual"
+                            class="perfil-foto-grande"
+                            id="foto-atual"
+
+                        >
+
+                        <!-- Input de arquivo escondido para funcionalidade real -->
+
+                        <input type="file" id="input-arquivo-foto" accept="image/*" style="display: none;">
+
+                        <button class="btn-acao btn-editar-foto" id="btn-mudar-foto">Alterar Foto</button>
+
+                    </div>
+
+                    <div class="perfil-info">
+
+                        <label for="input-nome">Usuario:</label>
+                        <input type="text" id="input-nome" value="Guardião Logado" disabled>
+
+                        <label for="input-bio">Biografia:</label>
+                        <textarea id="input-bio" disabled>Amante da natureza e defensor dos recursos hídricos.</textarea>
+
+                    </div>
+
+                    <div class="perfil-botoes">
+
+                        <button class="btn-acao btn-editar" id="btn-editar-perfil">Editar Dados</button>
+                        <button class="btn-acao btn-salvar oculto" id="btn-salvar-perfil">Salvar Alterações</button>
+
+                    </div>
+
+                    <hr class="linha-divisoria">
+
+                    <div class="perfil-opcoes-extras">
+
+                        <button class="btn-opcao anonimo">Ativar Modo Anônimo</button>
+                        <button class="btn-opcao trocar-conta">Trocar de Conta</button>
+                        <button class="btn-opcao sair">Fazer Logout</button>
+
+                    </div>
+
+                </div><!-- /.modal-conteudo -->
+
+            </div><!-- /.modal-conteudo -->
+
+                </div><!-- /#modal-perfil -->
+
+                <script src="/FrontEnd/JS/ambiente.js"></script>
+                <script src="/FrontEnd/JS/Geral.js"></script>
+
+                <!-- VLIBRAS -->
+
+                <div vw class="enabled">
+
+                    <div vw-access-button class="active"></div>
+
+                    <div vw-plugin-wrapper>
+
+                        <div class="vw-plugin-top-wrapper"></div>
+
+                    </div>
+
+                </div>
+
+                <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+                <script> new window.VLibras.Widget('https://vlibras.gov.br/app'); </script>
+
+                <!-- CENTRAL DE ACESSIBILIDADE -->
+
+                <div class="acessibilidade-container">
+
+                    <button id="btn-acessibilidade" aria-label="Abrir opções de acessibilidade"> ♿ </button>
+
+                    <div class="acessibilidade-menu">
+
+                        <button id="btn-contraste">Alto Contraste</button>
+                        <button id="btn-daltonismo">Daltonismo</button>
+                        <button id="aumentar-fonte">A+</button>
+                        <button id="diminuir-fonte">A-</button>
+                        <button id="btn-reset-acessibilidade">Restaurar</button>
+                        
+                    </div>
+
+                </div>
+            
+    </body>
+
+</html>
