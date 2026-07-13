@@ -1,24 +1,24 @@
-# 💧 Guardiãs das Águas | Bionova
+#Guardiãs das Águas | Bionova
 
 Bem-vindo ao repositório oficial do projeto **Guardiãs das Águas**, desenvolvido pela equipe Bionova como Trabalho de Conclusão de Curso (TCC) - SENAI Betim.
 
-## 🎯 Sobre o Projeto
+#Sobre o Projeto
 O Guardiãs das Águas é uma plataforma digital voltada para a conscientização ambiental, gestão de recursos hídricos e mobilização social. Nosso ecossistema une informação técnica, gamificação e interatividade para educar e engajar usuários na preservação do meio ambiente.
 
-## 🛠️ Stack Tecnológica
+#Stack Tecnológica
 * **Front-end:** HTML5, CSS3, JavaScript (Vanilla).
 * **Back-end:** Node.js, Express.js.
 * **Segurança:** Autenticação via JWT e criptografia com Bcrypt.
 * **Banco de Dados:** MongoDB (via Mongoose).
 * **Controle de Versão:** Git & GitHub.
 
-## 📂 Arquitetura do Repositório
+# Arquitetura do Repositório
 * `/Front-end` - Interfaces de usuário, lógicas de cliente, jogos interativos e assets.
 * `/Back-end` - Motor lógico, rotas de API, middlewares de segurança.
 * `/Banco de dados` - Estrutura e modelagem.
 * `/Documentos` - Documentação oficial definitiva (Relatório Técnico, Slides, Briefing e Pitch).
 
-## 🚀 Como Executar o Projeto Localmente
+# Como Executar o Projeto Localmente
 
 **1. Clone o repositório**
 `git clone https://github.com/JuliaTI09/Guardi-s-Das-Aguas.git`
